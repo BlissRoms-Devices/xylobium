@@ -6,13 +6,18 @@
            sync-j="4"
            fetch="https://gitlab.com" />
 
-<project path="device/xiaomi/raphael" name="android_device_xiaomi_raphael" remote="BlissRoms-Devices" revision="xylobium" />
-<project path="device/xiaomi/sm8150-common" name="android_device_xiaomi_sm8150-common" remote="BlissRoms-Devices" revision="xylobium" />
+<project path="device/xiaomi/raphael" name="android_device_xiaomi_raphael" remote="BlissRoms-Devices" revision="xylobium-20.2" />
+<project path="device/xiaomi/sm8150-common" name="android_device_xiaomi_sm8150-common" remote="BlissRoms-Devices" revision="xylobium-20.2" />
 <project path="kernel/xiaomi/sm8150" name="ralf979/android_kernel_xiaomi_sm8150" revision="xylobium" />
-<project path="hardware/xiaomi" name="hardware_xiaomi" remote="BlissRoms-Devices" revision="xylobium" />
-<project path="hardware/dolby" name="oscaro-resources/hardware_dolby" revision="lunaris-dolby" />
-<project path="vendor/xiaomi/sm8150-common" name="android_vendor_xiaomi_sm8150-common" remote="BlissRoms-Devices" revision="xylobium" />
-<project path="vendor/xiaomi/raphael" name="android_vendor_xiaomi_raphael" remote="BlissRoms-Devices" revision="xylobium" />
-<project path="vendor/xiaomi/miuicamera" name="ralf979/vendor_xiaomi_miuicamera" remote="gitlab" revision="xylobium" />
+<project path="hardware/xiaomi" name="hardware_xiaomi" remote="BlissRoms-Devices" revision="xylobium-20.2" />
+<project path="vendor/xiaomi/sm8150-common" name="android_vendor_xiaomi_sm8150-common" remote="BlissRoms-Devices" revision="xylobium-20.2" />
+<project path="vendor/xiaomi/raphael" name="android_vendor_xiaomi_raphael" remote="BlissRoms-Devices" revision="xylobium-20.2" />
+
+<project path="hardware/dolby" name="ralf979/hardware_dolby" revision="xylobium_aidl" />
+<project path="packages/apps/LunarisDolby" name="crdroidandroid/android_packages_apps_LunarisDolby" revision="17.0" />
+<project path="vendor/xiaomi/dolby" name="crdroidandroid/proprietary_vendor_xiaomi_dolby" remote="gitlab" revision="16.0" />
+
+<project path="device/xiaomi/miuicamera" name="ralf979/proprietary_device_xiaomi_miuicamera" revision="android-17.0" />
+<project path="vendor/xiaomi/miuicamera" name="ralf979/proprietary_vendor_xiaomi_miuicamera" revision="android-17.0" />
 
 </manifest>
