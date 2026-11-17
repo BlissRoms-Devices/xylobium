@@ -13,11 +13,11 @@
     <project path="device/motorola/milanf"
         name="BOBtheBlinker/android_device_motorola_milanf"
         remote="githubssh"
-        revision="blissrom-20.0" />
+        revision="blissrom-20.2" />
     <project path="device/motorola/sm6375-common"
         name="BOBtheBlinker/android_device_motorola_sm6375-common"
         remote="githubssh"
-        revision="blissrom-20.0" />
+        revision="blissrom-20.2" />
 
     <!-- Kernel tree -->
     <project path="kernel/motorola/sm6375"
