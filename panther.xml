@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <remove-project path="frameworks/base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="BlissRoms" />
+  <project path="frameworks/base" name="platform_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="BlissRoms" revision="xylobium-v20.2" />
   <project path="device/google/panther" remote="github" name="LineageOS/android_device_google_panther" />
   <project path="device/google/pantah" remote="github" name="BlissRoms-Devices/android_device_google_pantah" revision="xylobium" />
   <project path="device/google/gs201" remote="github" name="BlissRoms-Devices/android_device_google_gs201" revision="xylobium" />
