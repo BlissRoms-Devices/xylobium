@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/xiaomi/laurel_sprout" remote="github" name="BlissRoms-Devices/android_device_xiaomi_laurel_sprout" revision="xylobium" />
+  <project path="device/xiaomi/sm6125-common" remote="github" name="BlissRoms-Devices/android_device_xiaomi_sm6125-common" revision="xylobium" />
+  <project path="hardware/xiaomi" remote="github" name="LineageOS/android_hardware_xiaomi" />
+  <project path="kernel/xiaomi/sm6125" remote="github" name="LineageOS/android_kernel_xiaomi_sm6125" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_laurel_sprout" path="vendor/xiaomi/laurel_sprout" groups="muppets,muppets_laurel_sprout" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_sm6125-common" path="vendor/xiaomi/sm6125-common" groups="muppets,muppets_ginkgo,muppets_laurel_sprout" clone-depth="1" />
+</manifest>
