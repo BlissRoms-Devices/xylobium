@@ -18,7 +18,7 @@
       remote="githubssh" revision="blissrom-20.1" />
   <!-- Google GKI kernel source (stock ab/14024729) -->
   <project path="kernel/google/gki-5.15" name="kernel/common" remote="aosp"
-      revision="051a97cf151ab621acd9bc5e12faaec545b31d0d" upstream="android13-5.15-2025-07" clone-depth="1" />
+    revision="051a97cf151ab621acd9bc5e12faaec545b31d0d" upstream="deprecated/android13-5.15-2025-07" clone-depth="1" />
   <!-- Kernel toolchain at the stock build (clang r450784e, pahole v1.23) -->
   <project path="prebuilts/clang/kernel/android13-5.15" name="platform/prebuilts/clang/host/linux-x86" remote="aosp"
       revision="9f759dee5cdc5f85d076c642a192f6a9232f7058" upstream="android-gs-bluejay-5.10-android14" clone-depth="1">
