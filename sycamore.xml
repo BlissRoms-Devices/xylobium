@@ -3,7 +3,7 @@
   <remote name="githubssh" fetch="ssh://git@github.com/" />
 
   <!-- Sycamore device trees -->
-  <project path="device/motorola/sycamore_row_5G" name="BobTheBlinker/android_device_motorola_sycamore-row-5G"
+  <project path="device/motorola/sycamore" name="BobTheBlinker/android_device_motorola_sycamore"
       remote="githubssh" revision="blissrom-20.1">
       <copyfile src="kernel/scmversion" dest="kernel/google/gki-5.15/.scmversion" />
   </project>
@@ -28,9 +28,9 @@
       revision="083e34d8c2c4239be4967172427268c267585951" upstream="android-gs-bluejay-5.10-android14" clone-depth="1" />
 
   <!-- Vendor Trees -->
-  <project path="vendor/motorola/sycamore_row_5G" name="BobTheBlinker/android_vendor_motorola_sycamore-row-5G"
+  <project path="vendor/motorola/sycamore" name="BobTheBlinker/proprietary_vendor_motorola_sycamore"
       remote="githubssh" revision="blissrom-20.1" />
-  <project path="vendor/motorola/mt6835-common" name="BobTheBlinker/android_vendor_motorola_mt6835-common"
+  <project path="vendor/motorola/mt6835-common" name="BobTheBlinker/proprietary_vendor_motorola_mt6835-common"
       remote="githubssh" revision="blissrom-20.1" />
 
   <!-- MediaTek Platforms -->
