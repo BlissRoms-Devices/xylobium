@@ -13,9 +13,7 @@
   <!-- Sycamore kernel source -->
   <project path="kernel/motorola/mt6835" name="BobTheBlinker/android_kernel_motorola_mt6835"
       remote="githubssh" revision="blissrom-20.1" />
-  <!-- MediaTek vendor kernel modules -->
-  <project path="vendor/mediatek/kernel_modules" name="BobTheBlinker/android_kernel_motorola_mt6835-modules"
-      remote="githubssh" revision="blissrom-20.1" />
+
   <!-- Google GKI kernel source (stock ab/14024729) -->
   <project path="kernel/google/gki-5.15" name="kernel/common" remote="aosp"
     revision="051a97cf151ab621acd9bc5e12faaec545b31d0d" upstream="deprecated/android13-5.15-2025-07" clone-depth="1" />
